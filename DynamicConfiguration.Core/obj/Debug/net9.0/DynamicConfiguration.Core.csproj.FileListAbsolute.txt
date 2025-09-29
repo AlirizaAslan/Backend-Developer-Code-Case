@@ -1,0 +1,12 @@
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\bin\Debug\net9.0\DynamicConfiguration.Core.deps.json
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\bin\Debug\net9.0\DynamicConfiguration.Core.dll
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\bin\Debug\net9.0\DynamicConfiguration.Core.pdb
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\DynamicConfiguration.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\DynamicConfiguration.Core.AssemblyInfoInputs.cache
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\DynamicConfiguration.Core.AssemblyInfo.cs
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\DynamicConfiguration.Core.csproj.CoreCompileInputs.cache
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\DynamicConfiguration.Core.dll
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\refint\DynamicConfiguration.Core.dll
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\DynamicConfiguration.Core.pdb
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\ref\DynamicConfiguration.Core.dll
+C:\Users\mucur\OneDrive\Masaüstü\DynamicConfiguration\DynamicConfiguration.Core\obj\Debug\net9.0\DynamicConfiguration.Core.csproj.AssemblyReference.cache

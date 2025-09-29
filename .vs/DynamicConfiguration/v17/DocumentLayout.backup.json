@@ -1,0 +1,734 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\controllers\\configurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\controllers\\configurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\controllers\\rabbitmqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\controllers\\rabbitmqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\messaging\\rabbitmqeventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\messaging\\rabbitmqeventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\messaging\\nulleventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\messaging\\nulleventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\messaging\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\messaging\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\events\\configurationupdatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\events\\configurationupdatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\repositories\\mongodbconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\repositories\\mongodbconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18CAE083-9309-4D26-9069-A20469628422}|DynamicConfiguration.Example\\DynamicConfiguration.Example.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.example\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{18CAE083-9309-4D26-9069-A20469628422}|DynamicConfiguration.Example\\DynamicConfiguration.Example.csproj|solutionrelative:dynamicconfiguration.example\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.tests\\configurationreadererrorhandlingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|solutionrelative:dynamicconfiguration.tests\\configurationreadererrorhandlingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.tests\\configurationmemorycacheconcurrencytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|solutionrelative:dynamicconfiguration.tests\\configurationmemorycacheconcurrencytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.tests\\repositoryerrorhandlingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|solutionrelative:dynamicconfiguration.tests\\repositoryerrorhandlingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.tests\\repositoryconcurrencytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|solutionrelative:dynamicconfiguration.tests\\repositoryconcurrencytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.tests\\concurrencytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|solutionrelative:dynamicconfiguration.tests\\concurrencytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.tests\\configurationvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|solutionrelative:dynamicconfiguration.tests\\configurationvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\repositories\\inmemoryconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\repositories\\inmemoryconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\validation\\configurationvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\validation\\configurationvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\listeners\\configurationupdatelistener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\listeners\\configurationupdatelistener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.tests\\messagebrokertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|solutionrelative:dynamicconfiguration.tests\\messagebrokertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\configurationreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\configurationreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.tests\\configurationreadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F4A6C0E-846A-463D-BF53-A5382D0B7E14}|DynamicConfiguration.Tests\\DynamicConfiguration.Tests.csproj|solutionrelative:dynamicconfiguration.tests\\configurationreadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\configurationreaderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\configurationreaderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\cache\\configurationmemorycache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\cache\\configurationmemorycache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\repositories\\redisconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\repositories\\redisconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18CAE083-9309-4D26-9069-A20469628422}|DynamicConfiguration.Example\\DynamicConfiguration.Example.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18CAE083-9309-4D26-9069-A20469628422}|DynamicConfiguration.Example\\DynamicConfiguration.Example.csproj|solutionrelative:dynamicconfiguration.example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\repositories\\iconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\repositories\\iconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\repositories\\mssqlconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\repositories\\mssqlconfigurationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\pages\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\pages\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\pages\\_layout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\pages\\_layout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\pages\\_viewstart.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\pages\\_viewstart.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\models\\configurationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\models\\configurationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.core\\cache\\iconfigurationcache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C052B6F-059C-4364-8024-67C10FDCE650}|DynamicConfiguration.Core\\DynamicConfiguration.Core.csproj|solutionrelative:dynamicconfiguration.core\\cache\\iconfigurationcache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|c:\\users\\mucur\\onedrive\\masa\u00FCst\u00FC\\dynamicconfiguration\\dynamicconfiguration.webapi\\pages\\_viewimports.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BC23D4-CAE7-4721-872A-D6F2008E93D6}|DynamicConfiguration.WebApi\\DynamicConfiguration.WebApi.csproj|solutionrelative:dynamicconfiguration.webapi\\pages\\_viewimports.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DynamicConfiguration.WebApi\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NullEventBus.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Messaging\\NullEventBus.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Messaging\\NullEventBus.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Messaging\\NullEventBus.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Messaging\\NullEventBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:14:59.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RabbitMQController.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Controllers\\RabbitMQController.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Controllers\\RabbitMQController.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Controllers\\RabbitMQController.cs",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Controllers\\RabbitMQController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAwwEYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:04:25.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Program.cs",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAIAwwEQAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:17:17.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\appsettings.json",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T18:17:42.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RabbitMQEventBus.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Messaging\\RabbitMQEventBus.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Messaging\\RabbitMQEventBus.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Messaging\\RabbitMQEventBus.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Messaging\\RabbitMQEventBus.cs",
+              "ViewState": "AgIAABwBAAAAAAAAAAAwwDABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T18:48:02.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConfigurationController.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Controllers\\ConfigurationController.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Controllers\\ConfigurationController.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Controllers\\ConfigurationController.cs",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Controllers\\ConfigurationController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAzwHcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:16:49.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConfigurationUpdatedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Events\\ConfigurationUpdatedEvent.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Events\\ConfigurationUpdatedEvent.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Events\\ConfigurationUpdatedEvent.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Events\\ConfigurationUpdatedEvent.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T18:45:49.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Dockerfile",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Dockerfile",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Dockerfile",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Dockerfile",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-28T10:50:26.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEventBus.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Messaging\\IEventBus.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Messaging\\IEventBus.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Messaging\\IEventBus.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Messaging\\IEventBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T18:47:33.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MongoDbConfigurationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\MongoDbConfigurationRepository.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Repositories\\MongoDbConfigurationRepository.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\MongoDbConfigurationRepository.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Repositories\\MongoDbConfigurationRepository.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:14:51.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\docker-compose.yml",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\docker-compose.yml",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\docker-compose.yml",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\docker-compose.yml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwGAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-09-27T21:25:39.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RepositoryErrorHandlingTests.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\RepositoryErrorHandlingTests.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Tests\\RepositoryErrorHandlingTests.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\RepositoryErrorHandlingTests.cs",
+              "RelativeToolTip": "DynamicConfiguration.Tests\\RepositoryErrorHandlingTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:16:07.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConfigurationMemoryCacheConcurrencyTests.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConfigurationMemoryCacheConcurrencyTests.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Tests\\ConfigurationMemoryCacheConcurrencyTests.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConfigurationMemoryCacheConcurrencyTests.cs",
+              "RelativeToolTip": "DynamicConfiguration.Tests\\ConfigurationMemoryCacheConcurrencyTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:16:51.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfigurationReaderErrorHandlingTests.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConfigurationReaderErrorHandlingTests.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Tests\\ConfigurationReaderErrorHandlingTests.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConfigurationReaderErrorHandlingTests.cs",
+              "RelativeToolTip": "DynamicConfiguration.Tests\\ConfigurationReaderErrorHandlingTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:17:38.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Example\\Dockerfile",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Example\\Dockerfile",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Example\\Dockerfile",
+              "RelativeToolTip": "DynamicConfiguration.Example\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-28T10:49:58.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RepositoryConcurrencyTests.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\RepositoryConcurrencyTests.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Tests\\RepositoryConcurrencyTests.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\RepositoryConcurrencyTests.cs",
+              "RelativeToolTip": "DynamicConfiguration.Tests\\RepositoryConcurrencyTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:15:19.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ConfigurationValidatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConfigurationValidatorTests.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Tests\\ConfigurationValidatorTests.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConfigurationValidatorTests.cs",
+              "RelativeToolTip": "DynamicConfiguration.Tests\\ConfigurationValidatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:13:47.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ConfigurationValidator.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Validation\\ConfigurationValidator.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Validation\\ConfigurationValidator.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Validation\\ConfigurationValidator.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Validation\\ConfigurationValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:09:00.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConfigurationUpdateListener.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Listeners\\ConfigurationUpdateListener.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Listeners\\ConfigurationUpdateListener.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Listeners\\ConfigurationUpdateListener.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Listeners\\ConfigurationUpdateListener.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T18:48:52.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InMemoryConfigurationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\InMemoryConfigurationRepository.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Repositories\\InMemoryConfigurationRepository.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\InMemoryConfigurationRepository.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Repositories\\InMemoryConfigurationRepository.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAowHwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:13:21.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConcurrencyTests.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConcurrencyTests.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Tests\\ConcurrencyTests.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConcurrencyTests.cs",
+              "RelativeToolTip": "DynamicConfiguration.Tests\\ConcurrencyTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T18:59:54.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MessageBrokerTests.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\MessageBrokerTests.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Tests\\MessageBrokerTests.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\MessageBrokerTests.cs",
+              "RelativeToolTip": "DynamicConfiguration.Tests\\MessageBrokerTests.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T19:00:34.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ConfigurationReaderTests.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConfigurationReaderTests.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Tests\\ConfigurationReaderTests.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Tests\\ConfigurationReaderTests.cs",
+              "RelativeToolTip": "DynamicConfiguration.Tests\\ConfigurationReaderTests.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAUwEwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:22:08.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ConfigurationReader.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\ConfigurationReader.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\ConfigurationReader.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\ConfigurationReader.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\ConfigurationReader.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAkwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:13:01.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ConfigurationReaderFactory.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\ConfigurationReaderFactory.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\ConfigurationReaderFactory.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\ConfigurationReaderFactory.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\ConfigurationReaderFactory.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:13:49.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ConfigurationMemoryCache.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Cache\\ConfigurationMemoryCache.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Cache\\ConfigurationMemoryCache.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Cache\\ConfigurationMemoryCache.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Cache\\ConfigurationMemoryCache.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:08:53.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RedisConfigurationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\RedisConfigurationRepository.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Repositories\\RedisConfigurationRepository.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\RedisConfigurationRepository.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Repositories\\RedisConfigurationRepository.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:40:44.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IConfigurationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\IConfigurationRepository.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Repositories\\IConfigurationRepository.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\IConfigurationRepository.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Repositories\\IConfigurationRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:07:26.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Example\\Program.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Example\\Program.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Example\\Program.cs",
+              "RelativeToolTip": "DynamicConfiguration.Example\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:21:22.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MsSqlConfigurationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\MsSqlConfigurationRepository.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Repositories\\MsSqlConfigurationRepository.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Repositories\\MsSqlConfigurationRepository.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Repositories\\MsSqlConfigurationRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:41:27.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T20:06:20.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T18:19:34.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T18:18:33.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:21:03.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_ViewStart.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_ViewStart.cshtml.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Pages\\_ViewStart.cshtml.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_ViewStart.cshtml.cs",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Pages\\_ViewStart.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:04:57.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:07:21.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACsBAAAAAAAAAAAQwEQBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T20:08:16.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_Layout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_Layout.cshtml.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Pages\\_Layout.cshtml.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_Layout.cshtml.cs",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Pages\\_Layout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:20:13.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\wwwroot\\index.html",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\wwwroot\\index.html",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAowIEBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-26T19:53:30.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Pages\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_Layout.cshtml",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Pages\\_Layout.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwC0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T18:20:03.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\Index.cshtml",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T18:20:34.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ConfigurationItem.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Models\\ConfigurationItem.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Models\\ConfigurationItem.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Models\\ConfigurationItem.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Models\\ConfigurationItem.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:06:21.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IConfigurationCache.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Cache\\IConfigurationCache.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.Core\\Cache\\IConfigurationCache.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.Core\\Cache\\IConfigurationCache.cs",
+              "RelativeToolTip": "DynamicConfiguration.Core\\Cache\\IConfigurationCache.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:08:28.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_ViewImports.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_ViewImports.cshtml.cs",
+              "RelativeDocumentMoniker": "DynamicConfiguration.WebApi\\Pages\\_ViewImports.cshtml.cs",
+              "ToolTip": "C:\\Users\\mucur\\OneDrive\\Masa\u00FCst\u00FC\\DynamicConfiguration\\DynamicConfiguration.WebApi\\Pages\\_ViewImports.cshtml.cs",
+              "RelativeToolTip": "DynamicConfiguration.WebApi\\Pages\\_ViewImports.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:19:18.782Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

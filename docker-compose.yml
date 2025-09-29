@@ -1,0 +1,121 @@
+version: '3.8'
+
+services:
+  # MongoDB servisi
+  mongodb:
+    image: mongo:6.0
+    container_name: mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - dynamic-config-network
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password
+    # MongoDB'nin başlatılması için bekleme süresi
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+
+  # RabbitMQ servisi
+  rabbitmq:
+    image: rabbitmq:3.12-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    networks:
+      - dynamic-config-network
+    environment:
+      RABBITMQ_DEFAULT_USER: admin
+      RABBITMQ_DEFAULT_PASS: password
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 30s
+      timeout: 30s
+      retries: 3
+
+  # Redis servisi
+  redis:
+    image: redis:7.0-alpine
+    container_name: redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - dynamic-config-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Dynamic Configuration Web API servisi
+  dynamic-config-api:
+    build:
+      context: .
+      dockerfile: DynamicConfiguration.WebApi/Dockerfile
+    container_name: dynamic-config-api
+    ports:
+      - "5000:80"    # HTTP port
+      - "5001:443"   # HTTPS port (opsiyonel)
+    depends_on:
+      - mongodb
+      - rabbitmq
+      - redis
+    networks:
+      - dynamic-config-network
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:80
+      - ConnectionStrings__DefaultConnection=mongodb://admin:password@mongodb:27017/DynamicConfiguration?authSource=admin
+      - ConnectionStrings__RabbitMQ=amqp://admin:password@rabbitmq:5672/
+      - ConnectionStrings__Redis=redis:6379
+      - StorageType=MongoDb
+      - RefreshTimerIntervalInMs=30000
+      - Logging__LogLevel__Default=Debug
+      - Logging__LogLevel__Microsoft.AspNetCore=Information
+      - Logging__LogLevel__DynamicConfiguration.Core=Debug
+    volumes:
+      - ./DynamicConfiguration.WebApi/appsettings.json:/app/appsettings.json:ro
+    restart: unless-stopped
+
+  # Örnek uygulama servisi
+  example-app:
+    build:
+      context: .
+      dockerfile: DynamicConfiguration.Example/Dockerfile
+    container_name: example-app
+    depends_on:
+      dynamic-config-api:
+        condition: service_started
+    networks:
+      - dynamic-config-network
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=mongodb://admin:password@mongodb:27017/DynamicConfiguration?authSource=admin&retryWrites=true&w=majority
+      - ConnectionStrings__DynamicConfigApi=http://dynamic-config-api:8080
+      - StorageType=MongoDb
+      - RefreshTimerIntervalInMs=30000
+    restart: unless-stopped
+
+volumes:
+  mongodb_data:
+    driver: local
+  rabbitmq_data:
+    driver: local
+  redis_data:
+    driver: local
+
+networks:
+  dynamic-config-network:
+    driver: bridge

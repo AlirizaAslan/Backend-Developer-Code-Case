@@ -1,0 +1,386 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Configuration Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 8px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .btn-success {
+            background-color: #28a745;
+        }
+
+        .btn-danger {
+            background-color: #dc3545;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.4);
+        }
+
+        .modal-content {
+            background-color: #fefefe;
+            margin: 15% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 50%;
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Dynamic Configuration Management</h1>
+
+        <div class="card">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <input type="text" id="applicationName" class="form-control" placeholder="Application Name" value="SERVICE-A">
+                        <button class="btn" id="loadConfigurations">Load</button>
+                    </div>
+                </div>
+                <div class="col-md-6 text-end">
+                    <button class="btn btn-success" id="addNewConfig">Add New Configuration</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Configurations</h3>
+            <div class="table-responsive">
+                <table id="configurationsTable">
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Name</th>
+                            <th>Type</th>
+                            <th>Value</th>
+                            <th>Is Active</th>
+                            <th>Application Name</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Configuration Modal -->
+    <div id="addConfigurationModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Add New Configuration</h2>
+            <form id="addConfigurationForm">
+                <div class="mb-3">
+                    <label for="addName">Name</label>
+                    <input type="text" class="form-control" id="addName" required>
+                </div>
+                <div class="mb-3">
+                    <label for="addType">Type</label>
+                    <select class="form-select" id="addType" required>
+                        <option value="string">String</option>
+                        <option value="bool">Boolean</option>
+                        <option value="int">Integer</option>
+                        <option value="double">Double</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="addValue">Value</label>
+                    <input type="text" class="form-control" id="addValue" required>
+                </div>
+                <div class="mb-3">
+                    <label for="addApplicationName">Application Name</label>
+                    <input type="text" class="form-control" id="addApplicationName" required>
+                </div>
+                <div class="mb-3">
+                    <input type="checkbox" class="form-check-input" id="addIsActive" checked>
+                    <label class="form-check-label" for="addIsActive">Is Active</label>
+                </div>
+                <button type="button" class="btn btn-success" id="saveConfiguration">Save</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit Configuration Modal -->
+    <div id="editConfigurationModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Edit Configuration</h2>
+            <form id="editConfigurationForm">
+                <input type="hidden" id="editId">
+                <div class="mb-3">
+                    <label for="editName">Name</label>
+                    <input type="text" class="form-control" id="editName" required>
+                </div>
+                <div class="mb-3">
+                    <label for="editType">Type</label>
+                    <select class="form-select" id="editType" required>
+                        <option value="string">String</option>
+                        <option value="bool">Boolean</option>
+                        <option value="int">Integer</option>
+                        <option value="double">Double</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="editValue">Value</label>
+                    <input type="text" class="form-control" id="editValue" required>
+                </div>
+                <div class="mb-3">
+                    <label for="editApplicationName">Application Name</label>
+                    <input type="text" class="form-control" id="editApplicationName" required>
+                </div>
+                <div class="mb-3">
+                    <input type="checkbox" class="form-check-input" id="editIsActive">
+                    <label class="form-check-label" for="editIsActive">Is Active</label>
+                </div>
+                <button type="button" class="btn btn-success" id="updateConfiguration">Update</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Get the port from the current URL
+        const port = window.location.port ? `:${window.location.port}` : '';
+        const baseUrl = `${window.location.protocol}//${window.location.hostname}${port}`;
+
+        // Modal elements
+        const addModal = document.getElementById('addConfigurationModal');
+        const editModal = document.getElementById('editConfigurationModal');
+        const closeBtns = document.getElementsByClassName('close');
+
+        // Close modal when clicking on the close button
+        for (let i = 0; i < closeBtns.length; i++) {
+            closeBtns[i].onclick = function() {
+                addModal.style.display = 'none';
+                editModal.style.display = 'none';
+            }
+        }
+
+        // Close modal when clicking outside of it
+        window.onclick = function(event) {
+            if (event.target == addModal) {
+                addModal.style.display = 'none';
+            }
+            if (event.target == editModal) {
+                editModal.style.display = 'none';
+            }
+        }
+
+        // Load configurations
+        function loadConfigurations() {
+            const applicationName = document.getElementById('applicationName').value;
+
+            fetch(`${baseUrl}/api/configuration?applicationName=${applicationName}`)
+                .then(response => response.json())
+                .then(data => {
+                    const tbody = document.querySelector('#configurationsTable tbody');
+                    tbody.innerHTML = '';
+
+                    data.forEach(item => {
+                        const row = document.createElement('tr');
+                        row.innerHTML = `
+                            <td>${item.id}</td>
+                            <td>${item.name}</td>
+                            <td>${item.type}</td>
+                            <td>${item.value}</td>
+                            <td>${item.isActive ? 'Yes' : 'No'}</td>
+                            <td>${item.applicationName}</td>
+                            <td>
+                                <button class="btn edit-btn" data-id="${item.id}">Edit</button>
+                                <button class="btn btn-danger delete-btn" data-id="${item.id}">Delete</button>
+                            </td>
+                        `;
+                        tbody.appendChild(row);
+                    });
+                })
+                .catch(error => {
+                    console.error('Error loading configurations:', error);
+                    alert('Error loading configurations');
+                });
+        }
+
+        // Load configurations on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadConfigurations();
+        });
+
+        // Load configurations when button is clicked
+        document.getElementById('loadConfigurations').addEventListener('click', loadConfigurations);
+
+        // Show add configuration modal
+        document.getElementById('addNewConfig').addEventListener('click', function() {
+            document.getElementById('addConfigurationForm').reset();
+            document.getElementById('addApplicationName').value = document.getElementById('applicationName').value;
+            addModal.style.display = 'block';
+        });
+
+        // Save new configuration
+        document.getElementById('saveConfiguration').addEventListener('click', function() {
+            const configuration = {
+                name: document.getElementById('addName').value,
+                type: document.getElementById('addType').value,
+                value: document.getElementById('addValue').value,
+                applicationName: document.getElementById('addApplicationName').value,
+                isActive: document.getElementById('addIsActive').checked
+            };
+
+            fetch(`${baseUrl}/api/configuration`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(configuration)
+            })
+            .then(response => {
+                if (response.ok) {
+                    addModal.style.display = 'none';
+                    loadConfigurations();
+                } else {
+                    throw new Error('Error saving configuration');
+                }
+            })
+            .catch(error => {
+                console.error('Error saving configuration:', error);
+                alert('Error saving configuration');
+            });
+        });
+
+        // Edit configuration
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('edit-btn')) {
+                const id = e.target.getAttribute('data-id');
+
+                fetch(`${baseUrl}/api/configuration/${id}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        document.getElementById('editId').value = data.id;
+                        document.getElementById('editName').value = data.name;
+                        document.getElementById('editType').value = data.type;
+                        document.getElementById('editValue').value = data.value;
+                        document.getElementById('editApplicationName').value = data.applicationName;
+                        document.getElementById('editIsActive').checked = data.isActive;
+
+                        editModal.style.display = 'block';
+                    })
+                    .catch(error => {
+                        console.error('Error loading configuration:', error);
+                        alert('Error loading configuration');
+                    });
+            }
+        });
+
+        // Update configuration
+        document.getElementById('updateConfiguration').addEventListener('click', function() {
+            const id = document.getElementById('editId').value;
+            const configuration = {
+                id: parseInt(id),
+                name: document.getElementById('editName').value,
+                type: document.getElementById('editType').value,
+                value: document.getElementById('editValue').value,
+                applicationName: document.getElementById('editApplicationName').value,
+                isActive: document.getElementById('editIsActive').checked
+            };
+
+            fetch(`${baseUrl}/api/configuration/${id}`, {
+                method: 'PUT',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(configuration)
+            })
+            .then(response => {
+                if (response.ok) {
+                    editModal.style.display = 'none';
+                    loadConfigurations();
+                } else {
+                    throw new Error('Error updating configuration');
+                }
+            })
+            .catch(error => {
+                console.error('Error updating configuration:', error);
+                alert('Error updating configuration');
+            });
+        });
+
+        // Delete configuration
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('delete-btn')) {
+                const id = e.target.getAttribute('data-id');
+
+                if (confirm('Are you sure you want to delete this configuration?')) {
+                    fetch(`${baseUrl}/api/configuration/${id}`, {
+                        method: 'DELETE'
+                    })
+                    .then(response => {
+                        if (response.ok) {
+                            loadConfigurations();
+                        } else {
+                            throw new Error('Error deleting configuration');
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error deleting configuration:', error);
+                        alert('Error deleting configuration');
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>

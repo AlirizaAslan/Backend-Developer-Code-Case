@@ -1,0 +1,8 @@
+# Test projesinde tüm testleri çalıştırın
+dotnet test
+
+# Sadece belirli bir test sınıfını çalıştırın
+dotnet test --filter "ConfigurationReaderTests"
+
+# Belirli bir test metodunu çalıştırın
+dotnet test --filter "GetValue_ValidKey_ReturnsCorrectValue"
